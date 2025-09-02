@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dynamic Recipe Book</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="dropdown-nav">
+      <button class="dropbtn">Menu &#9662;</button>
+      <div class="dropdown-content">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="cuisine.html">Cuisine</a>
+        <a href="contact.html">Contact</a>
+        <a href="review.html">Review</a>
+      </div>
+    </nav>
+    <h1>VYANZAN</h1>
+    <p>Explore delicious, responsive, and dynamic recipes</p>
+  </header>
+
+  <section class="cuisine-section">
+    <h2>Choose a Cuisine</h2>
+    <div class="cuisine-buttons">
+      <button onclick="location.href='italian.html'">Italian</button>
+      <button onclick="location.href='indian.html'">Indian</button>
+      <button onclick="location.href='chinese.html'">Chinese</button>
+      <button onclick="location.href='mexican.html'">Mexican</button>
+      <!-- Add more cuisines as needed -->
+    </div>
+  </section>
+
+  <main>
+    <div id="recipe-container" class="recipe-container">
+      <!-- Recipes will be injected here dynamically -->
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Review</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="dropdown-nav">
+      <button class="dropbtn">Menu &#9662;</button>
+      <div class="dropdown-content">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="#cuisine-section">Cuisine</a>
+        <a href="contact.html">Contact</a>
+        <a href="review.html">Review</a>
+      </div>
+    </nav>
+    <h1>Review</h1>
+    <p>Share your feedback about our recipes!</p>
+  </header>
+  <main style="padding:2rem;text-align:center;">
+    <h2>Leave a Review</h2>
+    <form action="https://formspree.io/f/xdkldlze" method="POST" style="max-width:400px;margin:auto;">
+      <input type="text" name="name" placeholder="Your Name" required style="width:100%;padding:8px;margin-bottom:10px;">
+      <textarea name="review" placeholder="Your Review" required style="width:100%;padding:8px;margin-bottom:10px;"></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </main>
+</body>
+</html>

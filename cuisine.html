@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dynamic Recipe Book - All Cuisines</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="dropdown-nav">
+      <button class="dropbtn">Menu &#9662;</button>
+      <div class="dropdown-content">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="cuisine.html">Cuisine</a>
+        <a href="contact.html">Contact</a>
+        <a href="review.html">Review</a>
+      </div>
+    </nav>
+    <h1>Dynamic Recipe Book</h1>
+    <p>Explore delicious, responsive, and dynamic recipes</p>
+  </header>
+
+  <section class="cuisine-section">
+    <h2>Filter by Cuisine</h2>
+    <div class="cuisine-buttons">
+      <a href="cuisine.html"><button>All</button></a>
+      <a href="italian.html"><button>Italian</button></a>
+      <a href="indian.html"><button>Indian</button></a>
+      <a href="chinese.html"><button>Chinese</button></a>
+      <a href="mexican.html"><button>Mexican</button></a>
+      <!-- Add more cuisines as needed -->
+    </div>
+  </section>
+
+  <main>
+    <div id="recipe-container" class="recipe-container">
+      <!-- Recipes will be injected here dynamically -->
+    </div>
+  </main>
+
+  <script src="cuisine.js"></script>
+</body>
+</html>
